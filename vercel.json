@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/analytics", "destination": "https://owsho-analytics.vercel.app/analytics" },
+    { "source": "/analytics/:path*", "destination": "https://owsho-analytics.vercel.app/analytics/:path*" }
+  ]
+}
